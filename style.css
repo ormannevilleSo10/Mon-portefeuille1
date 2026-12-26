@@ -1,0 +1,135 @@
+/* Couleurs : modifiez-les ici pour changer tout le site */
+:root {
+    --fond: #f3f6fb;
+    --texte: #14213d;
+    --bleu: #1d3fbb;
+    --jaune: #ffc933;
+    color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --fond: #101a30;
+        --texte: #e8eefc;
+        --bleu: #2748b8;
+        color-scheme: dark;
+    }
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+    line-height: 1.6;
+    background: var(--fond);
+    color: var(--texte);
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    padding: 1rem 8vw;
+}
+
+a {
+    color: inherit;
+}
+
+section {
+    padding: 4rem 8vw;
+}
+
+p,
+article {
+    max-width: 60ch;
+    margin-bottom: 1rem;
+}
+
+/* Accueil : le grand bloc bleu */
+#accueil {
+    background: var(--bleu);
+    color: #fff;
+    padding-block: 6rem;
+}
+
+h1 {
+    font-size: clamp(3.5rem, 14vw, 9rem);
+    line-height: 0.95;
+    margin-bottom: 1.5rem;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+article {
+    border-left: 6px solid var(--jaune);
+    padding-left: 1rem;
+    margin-bottom: 2rem;
+}
+
+.bouton {
+    display: inline-block;
+    background: var(--jaune);
+    color: #14213d;
+    padding: 0.7rem 1.4rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:focus-visible {
+    outline: 3px solid var(--jaune);
+    outline-offset: 3px;
+}
+
+footer {
+    padding: 2rem 8vw;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+video {
+    display: block;
+    width: 100%;
+    max-width: 640px;
+    margin-top: 2.5rem;
+}
+
+table {
+    width: 100%;
+    max-width: 640px;
+    border-collapse: collapse;
+    margin-bottom: 1.5rem;
+}
+
+caption {
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+th,
+td {
+    border: 1px solid;
+    padding: 0.6rem;
+    text-align: left;
+}
+
+th {
+    background: var(--bleu);
+    color: #fff;
+}
